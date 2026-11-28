@@ -45,24 +45,6 @@ From desktop applications and browser extensions to AI-powered tools, developer 
 - ☁️ **Cloud Solutions** — Self-hosted platforms and infrastructure.
 
 
-<div align="center">
-
-## Technology
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-</div>
 
 ---
 
@@ -71,18 +53,6 @@ From desktop applications and browser extensions to AI-powered tools, developer 
 ![Followers](https://img.shields.io/github/followers/ansnew?style=for-the-badge&logo=github&label=Followers)
 ![Stars](https://img.shields.io/github/stars/ansnew?style=for-the-badge&logo=github&label=Organization%20Stars)
 
-**Explore our open-source work and follow our journey.**
-
-[GitHub Organization →](https://github.com/ansnew)
-
 </div>
 
 ---
-
-<div align="center">
-
-**ANSNEW TECH. — Building the future through software.**
-
-[Inside ANSNEW](https://inside.ansnew.com/)
-
-</div>
