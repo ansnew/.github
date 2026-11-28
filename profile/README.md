@@ -6,150 +6,48 @@
 
 **Smart Software · Open Source · AI & Automation · Digital Innovation**
 
-[![Website](https://img.shields.io/badge/Official_Website-inside.ansnew.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://inside.ansnew.com/)
+[![Website](https://img.shields.io/badge/Website-inside.ansnew.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://inside.ansnew.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-ANSNEW-181717?style=for-the-badge&logo=github)](https://github.com/ansnew)
 [![Company](https://img.shields.io/badge/Company-ANSNEW.COM-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ansnew.com/)
 
 **Founded 2015 · Dhaka, Bangladesh**
 
+</div>
+
 ---
 
-</div>
 
+**ANSNEW TECH.** is a software company building innovative, reliable, and high-performance digital products.
 
-## 🚀 Who We Are
+From desktop applications and browser extensions to AI-powered tools, developer technologies, and cloud platforms, we create software that solves real-world problems.
 
-**ANSNEW TECH.** is a software company focused on building innovative, reliable, and high-performance digital solutions.
+**Our mission: Make technology smarter, simpler, and more accessible.**
 
-We develop software that makes technology more accessible — from powerful desktop applications and browser extensions to AI platforms, programming languages, and enterprise-grade web systems.
+## Featured Projects
 
-Our mission is simple: **Build smart software that solves real-world problems.**
-
-| | |
+| Project | Description |
 |:---|:---|
-| 🏢 Founded | 2015 |
-| 📍 Location | Dhaka, Bangladesh |
-| 💻 Industry | Software Development & Technology |
-| 🌍 Projects | 15+ Projects & Products |
-| 🪟 Microsoft Store | 3 Apps |
-| 🔓 Open Source | Free & Open-Source Software |
+| [📥 Media Downloader 4K](https://github.com/ansnew/media-downloader) | All-in-one media downloading, conversion, and recording toolkit. |
+| [📄 Advanced PDF Reader](https://github.com/ansnew/pdf-reader) | Fast, native, cross-platform PDF reader built with Rust. |
+| [🎬 Project YX](https://github.com/ansnew/project-yx) | Open-source desktop video editor with 4K export support. |
+| [🗣️ LingoLearn Phonetics](https://github.com/ansnew/lingolearn-phonetics) | English pronunciation learning with IPA and speech tools. |
+| [🌐 LingoLearn Lens](https://github.com/ansnew/lingolearn-lens) | Multilingual browser translation extension. |
+| [📝 AutoForm Fill](https://github.com/ansnew/auto-form-fill-browser-extension) | Browser-based form generation and autofill utility. |
+| [☁️ ANSNEW CLOUD](https://github.com/ansnew/ansnew-cloud) | Self-hosted file management platform. |
 
-## 🌟 Featured Products
+## What We Build
 
-<table>
-<tr>
-<td width="50%">
-
-### 📥 Media Downloader 4K
-
-A complete desktop media toolkit.
-
-- Video and file downloads
-- Batch media conversion
-- AI background removal
-- Screenshot capture
-- Screen recording
-
-**Windows & Linux**
-
-[Explore Project](https://github.com/ansnew/media-downloader)
-
-</td>
-<td width="50%">
-
-### 📄 Advanced PDF Reader
-
-A modern, high-performance PDF reader.
-
-- Built with Rust
-- Native desktop interface
-- PDFium rendering engine
-- Cross-platform support
-- Fast and responsive
-
-[Explore Project](https://github.com/ansnew/pdf-reader)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🗣️ LingoLearn Phonetics
-
-Learn English pronunciation more effectively.
-
-- Real voice pronunciation
-- IPA phonetic transcription
-- English–Bangla dictionary
-- Speech-based learning
-
-[Explore Project](https://github.com/ansnew/lingolearn-phonetics)
-
-</td>
-<td width="50%">
-
-### 🎬 Project YX
-
-An open-source desktop video editor.
-
-- Smooth editing on low-end CPUs
-- Modern timeline interface
-- 4K video export
-- Vertical video support
-
-[Explore Project](https://github.com/ansnew/project-yx)
-
-</td>
-</tr>
-</table>
-
-## 📦 Our GitHub Repositories
-
-Explore our publicly available repositories and open-source projects.
-
-| Repository | Description | Language |
-|:---|:---|:---:|
-| [📥 Media Downloader](https://github.com/ansnew/media-downloader) | All-in-one desktop media toolkit | Python |
-| [📄 PDF Reader](https://github.com/ansnew/pdf-reader) | Native cross-platform PDF reader | Rust |
-| [🎬 Project YX](https://github.com/ansnew/project-yx) | Desktop video editor | TypeScript |
-| [🗣️ LingoLearn Phonetics](https://github.com/ansnew/lingolearn-phonetics) | English pronunciation learning | JavaScript |
-| [🌐 LingoLearn Lens](https://github.com/ansnew/lingolearn-lens) | Multilingual browser translation extension | JavaScript |
-| [📝 AutoForm Fill](https://github.com/ansnew/auto-form-fill-browser-extension) | Realistic fake-data form generator | JavaScript |
-| [☁️ ANSNEW CLOUD](https://github.com/ansnew/ansnew-cloud) | Self-hosted file management platform | PHP |
-| [🌐 ANSNEW Website](https://github.com/ansnew/ansnew.github.io) | Company website and GitHub Pages | HTML |
-
-
-> Visit our [GitHub organization](https://github.com/ansnew) to discover all repositories and future releases.
-
+- 🤖 **AI & Automation** — Intelligent applications, local AI, and workflow automation.
+- 🖥️ **Desktop Software** — High-performance Windows and Linux applications.
+- 🌐 **Web Platforms** — Modern applications, APIs, and enterprise systems.
+- 🧩 **Browser Extensions** — Productivity, language, and automation tools.
+- ⚙️ **Developer Tools** — Programming languages and engineering utilities.
+- ☁️ **Cloud Solutions** — Self-hosted platforms and infrastructure.
 
 
 <div align="center">
 
-## 📊 GitHub Overview
-
-![GitHub followers](https://img.shields.io/github/followers/ansnew?style=for-the-badge&logo=github&label=Followers)
-![GitHub Org Stars](https://img.shields.io/github/stars/ansnew?style=for-the-badge&logo=github&label=Organization%20Stars)
-![GitHub Repositories](https://img.shields.io/badge/Public_Repositories-8-181717?style=for-the-badge&logo=github)
-
-</div>
-
-
-
-
-## 🧠 Explore Our Technology
-
-We work across multiple areas of software engineering.
-
-- 🤖 **AI & Machine Learning** — Local LLMs, AI-powered applications, and intelligent automation.
-- 🖥️ **Desktop Applications** — Native Windows and Linux software.
-- 🌐 **Web Development** — Modern web applications, APIs, and enterprise platforms.
-- 🧩 **Browser Extensions** — Productivity, automation, and language tools.
-- ⚙️ **Developer Tools** — Programming languages, formatters, and development utilities.
-- ☁️ **Cloud Platforms** — Self-hosted applications and scalable infrastructure.
-
-## 🛠️ Technology Stack
-
-<div align="center">
+## Technology
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -163,5 +61,28 @@ We work across multiple areas of software engineering.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+![Followers](https://img.shields.io/github/followers/ansnew?style=for-the-badge&logo=github&label=Followers)
+![Stars](https://img.shields.io/github/stars/ansnew?style=for-the-badge&logo=github&label=Organization%20Stars)
+
+**Explore our open-source work and follow our journey.**
+
+[GitHub Organization →](https://github.com/ansnew)
+
+</div>
+
+---
+
+<div align="center">
+
+**ANSNEW TECH. — Building the future through software.**
+
+[Inside ANSNEW](https://inside.ansnew.com/)
 
 </div>
